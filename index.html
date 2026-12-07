@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dhruv Surti | Portfolio</title>
-<meta name="description" content="Portfolio of Dhruv Surti. Bachelor of Computer Science graduate from Deakin University in Melbourne, VIC.">
-<meta name="keywords" content="Dhruv Surti, Computer Science, Software, Data, Cloud, Python, C#, SQL, PostgreSQL, Snowflake, BigQuery, Google Cloud, Dataform, dlt, Fivetran, AWS, Docker, Looker Studio, Power BI, Tableau, Deakin University">
+<meta name="description" content="Portfolio of Dhruv Surti. Bachelor of Computer Science graduate majoring in Data Science from Deakin University in Melbourne, VIC.">
+<meta name="keywords" content="Dhruv Surti, Computer Science, Data Science, AI and Data Administrator, Python, SQL, PostgreSQL, BigQuery, Snowflake, Dataform, dlt, dbt, Fivetran, n8n, AWS, GCP, Docker, Looker Studio, Power BI, Tableau, Deakin University">
 <meta property="og:title" content="Dhruv Surti | Portfolio">
 <meta property="og:description" content="Bachelor of Computer Science graduate from Deakin University. Projects, experience, research, and technical skills.">
 <meta property="og:type" content="website">
@@ -32,7 +32,6 @@
   },
   "sameAs": [
     "https://www.linkedin.com/in/dhruv-surti-73b782390/",
-    
     "https://github.com/dhruv-surti"
   ]
 }
@@ -375,8 +374,18 @@ a {
 .about-lead {
   font-size: 0.95rem;
   color: var(--ink-secondary);
-  margin-bottom: 1.2rem;
-  max-width: 90ch;
+  margin-bottom: 1.4rem;
+  max-width: 96ch;
+}
+
+.highlights-subhead {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-bottom: 0.75rem;
 }
 
 .brief-grid {
@@ -388,13 +397,14 @@ a {
 .brief-col {
   background: var(--bg-subtle);
   border: 1px solid var(--border-light);
+  border-top: 3px solid var(--accent-blue);
   border-radius: var(--radius-sm);
   padding: 1rem 1.15rem;
 }
 
 .brief-col-title {
   font-family: var(--font-heading);
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--accent-blue);
   margin-bottom: 0.5rem;
@@ -424,45 +434,6 @@ a {
   width: 4px;
   height: 4px;
   background: var(--accent-blue);
-}
-
-/* Key Highlights Strip */
-.kpi-strip {
-  margin-top: 1.25rem;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
-}
-
-.kpi-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-left: 3px solid var(--accent-blue);
-  border-radius: var(--radius-sm);
-  padding: 1rem 1.2rem;
-  box-shadow: var(--shadow-card);
-}
-
-.kpi-value {
-  font-family: var(--font-heading);
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: var(--ink-primary);
-  line-height: 1.15;
-}
-
-.kpi-label {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--ink-secondary);
-  margin-top: 0.2rem;
-}
-
-.kpi-note {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--ink-muted);
-  margin-top: 0.15rem;
 }
 
 /* Section Layout */
@@ -586,37 +557,9 @@ section {
   margin-bottom: 0.75rem;
 }
 
-.proj-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
-  background: var(--bg-subtle);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-sm);
-  padding: 0.65rem 0.75rem;
-  margin: 0.9rem 0;
-}
-
-.ps-item {
-  text-align: center;
-}
-
-.ps-val {
-  font-family: var(--font-mono);
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--ink-primary);
-  display: block;
-}
-
-.ps-lbl {
-  font-size: 0.68rem;
-  color: var(--ink-muted);
-}
-
 /* Interactive Tabbed Evidence Viewer */
 .evidence-panel {
-  margin-top: 0.5rem;
+  margin-top: 1rem;
   margin-bottom: 1rem;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-sm);
@@ -813,6 +756,13 @@ section {
   font-size: 1.12rem;
   font-weight: 700;
   color: var(--ink-primary);
+  margin-bottom: 0.5rem;
+}
+
+.record-stack-line {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-blue);
   margin-bottom: 0.75rem;
 }
 
@@ -843,6 +793,16 @@ section {
   width: 5px;
   height: 5px;
   background: var(--accent-blue);
+}
+
+.sub-section-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin: 1.75rem 0 0.85rem;
 }
 
 /* Technical Skills Table Matrix */
@@ -1132,7 +1092,6 @@ footer {
 
 @media (max-width: 900px) {
   .brief-grid,
-  .kpi-strip,
   .projects-grid,
   .edu-cert-split,
   .ref-grid,
@@ -1215,7 +1174,7 @@ footer {
           <div class="title-group">
             <h1>Dhruv Surti</h1>
             <div class="role-subtitle">Bachelor of Computer Science (Major in Data Science)</div>
-            <div class="edu-quick">Deakin University | High Distinction Final-Year Average</div>
+            <div class="edu-quick">Deakin University | Melbourne, VIC</div>
           </div>
         </div>
         <div class="status-tag">
@@ -1241,59 +1200,36 @@ footer {
       <div class="brief-section">
         <div class="brief-heading">About Me</div>
         <p class="about-lead">
-          Computer Science graduate from Deakin University with a High Distinction average across all final-year subjects. I build software systems, scalable cloud deployments, automated data pipelines, and interactive analytics tools across Python, C#, SQL, Google Cloud (BigQuery, Dataform), Snowflake, and AWS.
+          Recent Computer Science graduate majoring in Data Science from Deakin University. Currently working as an AI and Data Administrator at Natural Velocity, maintaining and curating data for local LLM servers, testing and documenting AI and automation platforms, and providing network support for The District Docklands Corporation. Hands-on experience building reliable data pipelines using Python, SQL, and modern data engineering frameworks including dlt, dbt, and Fivetran across Snowflake, AWS, and GCP, alongside practical experience with AI workflow tools such as n8n. Brings a hardworking and analytical mindset, backed by strong stakeholder communication and reporting skills.
         </p>
+
+        <div class="highlights-subhead">Featured Work Highlights</div>
         <div class="brief-grid">
           <div class="brief-col">
-            <div class="brief-col-title">Software, Cloud &amp; Systems</div>
+            <div class="brief-col-title">Multi-Clinic Dental Analytics Platform (GCP)</div>
             <ul class="brief-list">
-              <li>Managing local NVIDIA Spark LLM servers, cloud platforms, and corporate IT support at Natural Velocity</li>
-              <li>Deployed load-balanced Node.js and Docker containers on AWS EC2 with CloudWatch stress monitoring</li>
-              <li>Built custom C# indexing structures (Skip-Lists, Heaps, Stacks) to optimise query lookups</li>
+              <li>Serverless analytics platform in Sydney using Python, dlt, Docker, and Cloud Run Jobs</li>
+              <li>Layered BigQuery marts built with Dataform SQLX and automated quality assertions</li>
+              <li>Live Looker Studio dashboard tracking billings, collections, and conversion rates</li>
             </ul>
           </div>
           <div class="brief-col">
-            <div class="brief-col-title">Data Pipelines &amp; Architecture</div>
+            <div class="brief-col-title">Australian SME Government Contract Pipeline</div>
             <ul class="brief-list">
-              <li>Led a 17-member team for Deakin's Victorian bushfire forecasting platform across 78,691 records</li>
-              <li>Built an end-to-end AusTender ELT pipeline using Python, Fivetran, and Snowflake Dynamic Tables</li>
-              <li>Built a serverless GCP analytics platform using Python, dlt, Cloud Run, BigQuery, Dataform, and Looker Studio</li>
-              <li>Engineered an idempotent Python, PostgreSQL, and dbt pipeline for live ClinicalTrials.gov data</li>
+              <li>Automated ELT pipeline ingesting AusTender contract data from data.gov.au in Python</li>
+              <li>Scheduled Fivetran syncs into Snowflake with role-based warehouse access</li>
+              <li>Three-layer Snowflake Dynamic Tables grouping SME contracts into lending tiers</li>
             </ul>
           </div>
           <div class="brief-col">
-            <div class="brief-col-title">Research &amp; Analytics</div>
+            <div class="brief-col-title">FireFusion Bushfire Forecasting Platform</div>
             <ul class="brief-list">
-              <li>Authored an ACM-formatted NLP research paper benchmarking RoBERTa models (0.886 F1 score)</li>
-              <li>Created Power BI and Tableau dashboards analysing $28.5M in retail sales and 10,000 household energy accounts</li>
-              <li>Represented Deakin University in cricket at the 2024 UniSport Nationals tournament</li>
+              <li>Spatial and temporal Hub and Spoke data model in PostgreSQL and Supabase unifying five Victorian datasets</li>
+              <li>End to end ETL pipelines with custom Python spatial validation and DataOps lineage</li>
+              <li>Mentored eight junior engineers using clear data contracts and semantic layers</li>
             </ul>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Key Highlights Strip -->
-    <div class="kpi-strip">
-      <div class="kpi-card">
-        <div class="kpi-value">High Distinction</div>
-        <div class="kpi-label">Final-Year Subject Average</div>
-        <div class="kpi-note">B.CompSc, Deakin University</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-value">8 Projects</div>
-        <div class="kpi-label">Software, Cloud, Data &amp; BI</div>
-        <div class="kpi-note">Python, C#, GCP, Snowflake, AWS &amp; SQL</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-value">78,691 Records</div>
-        <div class="kpi-label">Unified Bushfire ETL Pipeline</div>
-        <div class="kpi-note">17-Member Team Lead at Deakin</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-value">0.886 F1 Score</div>
-        <div class="kpi-label">Fine-Tuned RoBERTa Research</div>
-        <div class="kpi-note">Benchmarked 6 ML Model Families</div>
       </div>
     </div>
   </div>
@@ -1306,33 +1242,27 @@ footer {
         <h2 class="sec-title">Projects</h2>
       </div>
       <div class="filter-group" role="group" aria-label="Filter projects">
-        <button class="filter-btn active" data-filter="all">All Projects (8)</button>
+        <button class="filter-btn active" data-filter="all">All Projects (6)</button>
         <button class="filter-btn" data-filter="de">Data Pipelines</button>
         <button class="filter-btn" data-filter="bi">Analytics &amp; BI</button>
-        <button class="filter-btn" data-filter="sw">Software, C# &amp; Cloud</button>
+        <button class="filter-btn" data-filter="web">Web &amp; Tools</button>
       </div>
     </div>
 
     <div class="projects-grid">
 
       <!-- Project 1: Multi-Clinic Dental Analytics & Revenue Platform (GCP) -->
-      <article class="proj-card wide" data-category="de bi sw">
+      <article class="proj-card wide" data-category="de bi">
         <div class="proj-top">
           <span class="proj-category">Google Cloud (BigQuery, Dataform, Cloud Run) | Python &amp; dlt | Looker Studio</span>
           <span class="proj-year">2026</span>
         </div>
         <h3 class="proj-title">Multi-Clinic Dental Analytics &amp; Revenue Platform (GCP)</h3>
         <ul class="bullet-list">
-          <li>Built a serverless cloud analytics platform on GCP (Sydney, australia-southeast1) ingesting practice management and finance feeds via Python, dlt, Docker, Artifact Registry, and Cloud Run Jobs using least-privilege service accounts</li>
-          <li>Structured BigQuery into raw, staging, and mart layers using Google Cloud Dataform (SQLX) with 10 automated data quality assertions covering deduplication, clinic name standardisation, financial reconciliation, and orphaned billings</li>
-          <li>Published an interactive Looker Studio executive dashboard tracking billings vs. collections, 30-day Smile Discovery conversion rates, payment methods, and live billing exceptions across four clinics</li>
+          <li>Built a serverless cloud analytics platform on GCP in the Sydney region (australia-southeast1) ingesting practice management and finance feeds via Python, dlt, Docker, Artifact Registry, and Cloud Run Jobs using least-privilege service accounts</li>
+          <li>Structured BigQuery into raw, staging, and mart layers using Google Cloud Dataform (SQLX) with automated data quality assertions covering deduplication, clinic name standardisation, financial reconciliation, and orphaned billings</li>
+          <li>Published an interactive Looker Studio executive dashboard tracking billings vs. collections, Smile Discovery conversion rates, payment methods, and live billing exceptions across clinics</li>
         </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">Serverless GCP</span><span class="ps-lbl">Cloud Run &amp; BigQuery</span></div>
-          <div class="ps-item"><span class="ps-val">10 Assertions</span><span class="ps-lbl">Dataform SQLX Checks</span></div>
-          <div class="ps-item"><span class="ps-val">australia-southeast1</span><span class="ps-lbl">Sydney Data Residency</span></div>
-        </div>
 
         <div class="evidence-panel">
           <div class="evidence-header">
@@ -1367,7 +1297,7 @@ footer {
         </div>
       </article>
 
-      <!-- Project 1: Australian SME Government Contract Pipeline (NEW) -->
+      <!-- Project 2: Australian SME Government Contract Pipeline -->
       <article class="proj-card wide" data-category="de bi">
         <div class="proj-top">
           <span class="proj-category">Python | Fivetran | Snowflake Dynamic Tables</span>
@@ -1376,26 +1306,20 @@ footer {
         <h3 class="proj-title">Australian SME Government Contract Pipeline</h3>
         <ul class="bullet-list">
           <li>Built an automated ELT pipeline extracting historical AusTender government contract files from the data.gov.au API, parsing Windows cp1252 tab-separated streams and stripping legacy Excel formatting in Python and pandas</li>
-          <li>Configured Fivetran for automated 6-hour syncs from staged Google Sheets into a dedicated Snowflake warehouse (RAW_DATA.AUSTENDER_CONTRACTS) with role-based access control</li>
-          <li>Engineered a 3-layer Snowflake Dynamic Tables transformation pipeline (Staging, Intermediate, and Final BI Mart) with a 1-hour target lag, filtering contracts between $10K and $500K AUD into Micro, Small, and Medium SME loan tiers</li>
+          <li>Configured Fivetran for automated syncs from staged Google Sheets into a dedicated Snowflake warehouse (RAW_DATA.AUSTENDER_CONTRACTS) with role-based access control</li>
+          <li>Engineered a layered Snowflake Dynamic Tables transformation pipeline (Staging, Intermediate, and Final BI Mart) grouping SME government contracts into Micro, Small, and Medium lending tiers</li>
         </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">6-Hour Sync</span><span class="ps-lbl">Automated Fivetran Load</span></div>
-          <div class="ps-item"><span class="ps-val">1-Hour Lag</span><span class="ps-lbl">Snowflake Dynamic Tables</span></div>
-          <div class="ps-item"><span class="ps-val">$10K to $500K</span><span class="ps-lbl">3 SME Lending Tiers</span></div>
-        </div>
 
         <div class="evidence-panel">
           <div class="evidence-header">
             <span class="evidence-title">Pipeline Architecture &amp; Output Preview (Select view below)</span>
             <div class="evidence-tabs">
               <button class="ev-tab active" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/SnowflakeResults.png" data-fallback="AusTender_Project/images/SnowflakeResults.png" data-cap="Snowflake Final BI Mart (MART_AGENCY_SME_DEMAND): Total Contracts, Funding Volume, and Average Contract Size by Agency">1. Final BI Mart</button>
-              <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/SnoflakeSqlFiles.png" data-fallback="AusTender_Project/images/SnoflakeSqlFiles.png" data-cap="Snowflake SQL Workspace: 3-Layer Dynamic Tables (STG_AU_CONTRACTS, INT_SME_FUNDING, MART_AGENCY_SME_DEMAND)">2. Dynamic Tables SQL</button>
+              <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/SnoflakeSqlFiles.png" data-fallback="AusTender_Project/images/SnoflakeSqlFiles.png" data-cap="Snowflake SQL Workspace: Layered Dynamic Tables (STG_AU_CONTRACTS, INT_SME_FUNDING, MART_AGENCY_SME_DEMAND)">2. Dynamic Tables SQL</button>
               <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/FiveTranDestinationSetup.png" data-fallback="AusTender_Project/images/FiveTranDestinationSetup.png" data-cap="Snowflake Role &amp; Warehouse Setup: Provisioned FIVETRAN_ROLE, User, and X-Small Warehouse">3. Snowflake Setup</button>
               <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/FiveTranConnection.png" data-fallback="AusTender_Project/images/FiveTranConnection.png" data-cap="Fivetran Source Mapping: Staged Google Sheets Range Mapped to RAW_DATA.AUSTENDER_CONTRACTS">4. Fivetran Mapping</button>
               <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/GoogleSheetConnection.png" data-fallback="AusTender_Project/images/GoogleSheetConnection.png" data-cap="Source Validation: Verified OAuth Read Access and Named Range Validation">5. Source Validation</button>
-              <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/DataSync.png" data-fallback="AusTender_Project/images/DataSync.png" data-cap="Initial Sync Execution: Completed Initial Load into Snowflake in 55 Seconds on a 6-Hour Schedule">6. Sync Execution</button>
+              <button class="ev-tab" data-target-img="smeMainImg" data-target-cap="smeMainCap" data-img="https://raw.githubusercontent.com/dhruv-surti/sme-funding-pipeline/main/AusTender_Project/images/DataSync.png" data-fallback="AusTender_Project/images/DataSync.png" data-cap="Sync Execution: Automated Load into Snowflake via Fivetran">6. Sync Execution</button>
             </div>
           </div>
           <div class="evidence-stage" onclick="openLightbox(document.getElementById('smeMainImg').src)">
@@ -1419,7 +1343,7 @@ footer {
         </div>
       </article>
 
-      <!-- Project 2: Residential Energy Analytics with Interactive Viewer -->
+      <!-- Project 3: Residential Energy Analytics with Interactive Viewer -->
       <article class="proj-card wide" data-category="bi de">
         <div class="proj-top">
           <span class="proj-category">MySQL | Excel Financial Model | Tableau</span>
@@ -1427,23 +1351,17 @@ footer {
         </div>
         <h3 class="proj-title">Residential Energy Analytics &amp; Margin Assurance</h3>
         <ul class="bullet-list">
-          <li>Modelled grid power consumption and $218K in billings for 10,000 Australian households in MySQL</li>
-          <li>Remediated 150 data quality errors via SQL and built an Excel financial model evaluating tariff margins</li>
+          <li>Modelled residential grid power consumption and customer billings across Australian states in MySQL</li>
+          <li>Remediated data quality anomalies via SQL and built an Excel financial model evaluating tariff margins</li>
           <li>Published a Tableau dashboard comparing profit margins across EV charging, Solar, and Standard utility plans</li>
         </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">10,000</span><span class="ps-lbl">Australian Households</span></div>
-          <div class="ps-item"><span class="ps-val">$218K</span><span class="ps-lbl">Billings Evaluated</span></div>
-          <div class="ps-item"><span class="ps-val">150</span><span class="ps-lbl">SQL Quality Fixes</span></div>
-        </div>
 
         <div class="evidence-panel">
           <div class="evidence-header">
             <span class="evidence-title">Project Output Preview (Select view below)</span>
             <div class="evidence-tabs">
               <button class="ev-tab active" data-target-img="energyMainImg" data-target-cap="energyMainCap" data-img="final_dashboard.jpg" data-fallback="final_dashboard.png" data-cap="Tableau Dashboard: Energy Commercial Performance">1. Full Dashboard</button>
-              <button class="ev-tab" data-target-img="energyMainImg" data-target-cap="energyMainCap" data-img="distribution_state.jpg" data-fallback="distribution_state.png" data-cap="Geographic Revenue Distribution Across Australian States ($218,498 Total)">2. State Map</button>
+              <button class="ev-tab" data-target-img="energyMainImg" data-target-cap="energyMainCap" data-img="distribution_state.jpg" data-fallback="distribution_state.png" data-cap="Geographic Revenue Distribution Across Australian States">2. State Map</button>
               <button class="ev-tab" data-target-img="energyMainImg" data-target-cap="energyMainCap" data-img="plan_by_state.png" data-fallback="plan_by_state.png" data-cap="Customer Tariff Plan Mix by State (EV Premium, Green Gas, Solar, Standard)">3. Plan Mix</button>
               <button class="ev-tab" data-target-img="energyMainImg" data-target-cap="energyMainCap" data-img="product_segment.png" data-fallback="product_segment.png" data-cap="Total Revenue Comparison by Product Segment">4. Product Segment</button>
               <button class="ev-tab" data-target-img="energyMainImg" data-target-cap="energyMainCap" data-img="avg_revenue_per_user.png" data-fallback="avg_revenue_per_user.png" data-cap="Average Revenue Per User (ARPU) Matrix by State and Plan">5. ARPU Matrix</button>
@@ -1470,66 +1388,7 @@ footer {
         </div>
       </article>
 
-      <!-- Project 3: Cloud Scaling, Load Balancing & Docker Deployment -->
-      <article class="proj-card" data-category="sw">
-        <div class="proj-top">
-          <span class="proj-category">AWS (EC2, ELB, CloudWatch) | Docker | Node.js</span>
-          <span class="proj-year">2025</span>
-        </div>
-        <h3 class="proj-title">Cloud Scaling, Load Balancing &amp; Docker Deployment</h3>
-        <ul class="bullet-list">
-          <li>Deployed Node.js web servers on AWS EC2, created custom machine image templates, and set up a Load Balancer to split heavy traffic across multiple server instances</li>
-          <li>Set up AWS CloudWatch to monitor CPU load and network throughput during stress tests, and packaged the application in Docker containers for fast deployment across servers</li>
-        </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">AWS EC2 &amp; ELB</span><span class="ps-lbl">Multi-Instance Scaling</span></div>
-          <div class="ps-item"><span class="ps-val">CloudWatch</span><span class="ps-lbl">CPU &amp; Network Metrics</span></div>
-          <div class="ps-item"><span class="ps-val">Docker</span><span class="ps-lbl">Containerised Rollout</span></div>
-        </div>
-
-        <div class="proj-footer">
-          <div class="stack-pills">
-            <span class="stack-pill">AWS EC2</span>
-            <span class="stack-pill">Elastic Load Balancing</span>
-            <span class="stack-pill">CloudWatch</span>
-            <span class="stack-pill">Docker</span>
-            <span class="stack-pill">Node.js</span>
-          </div>
-          <a href="https://github.com/dhruv-surti" target="_blank" rel="noopener" class="gh-link">GitHub</a>
-        </div>
-      </article>
-
-      <!-- Project 4: Query Optimization & Data Structures in C# -->
-      <article class="proj-card" data-category="sw">
-        <div class="proj-top">
-          <span class="proj-category">C# | Data Structures &amp; Algorithms</span>
-          <span class="proj-year">2024</span>
-        </div>
-        <h3 class="proj-title">Query Optimization &amp; Data Structures in C#</h3>
-        <ul class="bullet-list">
-          <li>Coded custom indexing and search structures (Skip-Lists, Heaps, and Stacks) in C# to understand how data retrieval scales under the hood</li>
-          <li>Tested different range-query and caching methods to cut slow full-list scans down to fast logarithmic and constant-time lookups</li>
-        </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">C# (.NET)</span><span class="ps-lbl">Custom Structures</span></div>
-          <div class="ps-item"><span class="ps-val">O(log n) &amp; O(1)</span><span class="ps-lbl">Lookup Complexity</span></div>
-          <div class="ps-item"><span class="ps-val">Skip-Lists &amp; Heaps</span><span class="ps-lbl">Indexing &amp; Caching</span></div>
-        </div>
-
-        <div class="proj-footer">
-          <div class="stack-pills">
-            <span class="stack-pill">C#</span>
-            <span class="stack-pill">Object-Oriented Programming</span>
-            <span class="stack-pill">Skip-Lists &amp; Heaps</span>
-            <span class="stack-pill">Query Caching</span>
-          </div>
-          <a href="https://github.com/dhruv-surti" target="_blank" rel="noopener" class="gh-link">GitHub</a>
-        </div>
-      </article>
-
-      <!-- Project 5: Coles Sales Performance Dashboard -->
+      <!-- Project 4: Coles Sales Performance Dashboard -->
       <article class="proj-card" data-category="bi">
         <div class="proj-top">
           <span class="proj-category">Power BI | Star Schema | DAX</span>
@@ -1537,16 +1396,10 @@ footer {
         </div>
         <h3 class="proj-title">Coles Sales Performance Dashboard</h3>
         <ul class="bullet-list">
-          <li>Architected a Star Schema dimensional model using Power Query and DAX across 6 Australian states</li>
-          <li>Built an interactive Power BI report analysing $28.5M in aggregate retail revenue over two quarters</li>
-          <li>Visualised team productivity metrics alongside target variance analytics to identify underperforming locations</li>
+          <li>Architected a Star Schema dimensional model using Power Query and DAX across Australian states</li>
+          <li>Built an interactive Power BI report analysing retail sales performance and quarterly target variance</li>
+          <li>Visualised team productivity metrics alongside forecast variance to identify underperforming store locations</li>
         </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">$28.5M</span><span class="ps-lbl">Retail Revenue</span></div>
-          <div class="ps-item"><span class="ps-val">6 States</span><span class="ps-lbl">Star Schema</span></div>
-          <div class="ps-item"><span class="ps-val">2 Quarters</span><span class="ps-lbl">Variance Analytics</span></div>
-        </div>
 
         <div class="evidence-panel">
           <div class="evidence-stage compact" onclick="openLightbox(this.querySelector('img').src)">
@@ -1569,7 +1422,7 @@ footer {
         </div>
       </article>
 
-      <!-- Project 6: Clinical Trials Idempotent ETL Pipeline -->
+      <!-- Project 5: Clinical Trials Idempotent ETL Pipeline -->
       <article class="proj-card" data-category="de">
         <div class="proj-top">
           <span class="proj-category">Python | PostgreSQL | dbt</span>
@@ -1579,14 +1432,8 @@ footer {
         <ul class="bullet-list">
           <li>Engineered Python data ingestion for live clinical trial JSON feeds using ClinicalTrials.gov REST APIs</li>
           <li>Populated PostgreSQL tables using transactional upsert logic (ON CONFLICT DO UPDATE) for safe pipeline re-runs</li>
-          <li>Constructed dbt staging and mart models with 4 automated test suites for continuous data validation</li>
+          <li>Constructed dbt staging and mart models with automated test suites for continuous data validation</li>
         </ul>
-
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">REST API</span><span class="ps-lbl">Live JSON Ingestion</span></div>
-          <div class="ps-item"><span class="ps-val">Idempotent</span><span class="ps-lbl">PostgreSQL Upserts</span></div>
-          <div class="ps-item"><span class="ps-val">4 Suites</span><span class="ps-lbl">dbt Validation Tests</span></div>
-        </div>
 
         <div class="evidence-panel">
           <div class="evidence-stage compact" onclick="openLightbox(this.querySelector('img').src)">
@@ -1609,25 +1456,19 @@ footer {
         </div>
       </article>
 
-      <!-- Project 7: Instant Credential Portal -->
-      <article class="proj-card wide" data-category="sw">
+      <!-- Project 6: Instant Credential Portal -->
+      <article class="proj-card wide" data-category="web">
         <div class="proj-top">
           <span class="proj-category">Google Apps Script | JavaScript | Web Application</span>
           <span class="proj-year">2026</span>
         </div>
         <h3 class="proj-title">Instant Credential Portal (NVIDIA Developer Workshop)</h3>
         <ul class="bullet-list">
-          <li>Deployed a web application using Google Apps Script, JavaScript, and Google Sheets for 40+ attendees</li>
+          <li>Deployed a web application using Google Apps Script, JavaScript, and Google Sheets for live workshop attendees</li>
           <li>Replaced dynamic claims with pre-assigned QR code lookups to eliminate race conditions and downtime</li>
         </ul>
 
-        <div class="proj-stats">
-          <div class="ps-item"><span class="ps-val">40+ Attendees</span><span class="ps-lbl">Live Workshop Scale</span></div>
-          <div class="ps-item"><span class="ps-val">Zero</span><span class="ps-lbl">Race Conditions</span></div>
-          <div class="ps-item"><span class="ps-val">100%</span><span class="ps-lbl">System Availability</span></div>
-        </div>
-
-        <div class="proj-footer">
+        <div class="proj-footer" style="margin-top:1rem;">
           <div class="stack-pills">
             <span class="stack-pill">Google Apps Script</span>
             <span class="stack-pill">JavaScript</span>
@@ -1648,7 +1489,7 @@ footer {
         <div class="sec-tag">Capabilities</div>
         <h2 class="sec-title">Technical Skills</h2>
       </div>
-      <div class="sec-subtitle">Languages, databases, cloud infrastructure, and analytics tools used across my projects.</div>
+      <div class="sec-subtitle">Languages, databases, cloud infrastructure, and analytics tools used across my work.</div>
     </div>
 
     <div class="skills-table">
@@ -1667,20 +1508,7 @@ footer {
       </div>
 
       <div class="skill-row">
-        <div class="skill-domain">C# &amp; Software Development</div>
-        <div class="skill-tags">
-          <span class="s-tag">C#</span>
-          <span class="s-tag">Object-Oriented Programming (OOP)</span>
-          <span class="s-tag">Data Structures &amp; Algorithms</span>
-          <span class="s-tag">Skip-Lists, Heaps &amp; Stacks</span>
-          <span class="s-tag">Node.js</span>
-          <span class="s-tag">JavaScript</span>
-          <span class="s-tag">React</span>
-        </div>
-      </div>
-
-      <div class="skill-row">
-        <div class="skill-domain">SQL &amp; Databases</div>
+        <div class="skill-domain">SQL &amp; Warehousing</div>
         <div class="skill-tags">
           <span class="s-tag">Google BigQuery</span>
           <span class="s-tag">Snowflake (Dynamic Tables)</span>
@@ -1694,31 +1522,32 @@ footer {
       </div>
 
       <div class="skill-row">
-        <div class="skill-domain">Data Pipelines &amp; ELT Tools</div>
+        <div class="skill-domain">Data Pipelines &amp; Automation</div>
         <div class="skill-tags">
           <span class="s-tag">dlt (Data Load Tool)</span>
           <span class="s-tag">Google Cloud Dataform (SQLX)</span>
           <span class="s-tag">Fivetran</span>
           <span class="s-tag">dbt</span>
+          <span class="s-tag">n8n</span>
           <span class="s-tag">Apache Spark</span>
-          <span class="s-tag">Hadoop</span>
-          <span class="s-tag">Kafka</span>
           <span class="s-tag">Airflow</span>
+          <span class="s-tag">Kafka</span>
           <span class="s-tag">REST APIs</span>
         </div>
       </div>
 
       <div class="skill-row">
-        <div class="skill-domain">Cloud, DevOps &amp; Systems</div>
+        <div class="skill-domain">Cloud, DevOps &amp; IT Operations</div>
         <div class="skill-tags">
           <span class="s-tag">GCP (Cloud Run Jobs, Artifact Registry, IAM)</span>
-          <span class="s-tag">AWS (EC2, ELB, CloudWatch, S3, RDS)</span>
+          <span class="s-tag">AWS</span>
           <span class="s-tag">Docker</span>
           <span class="s-tag">Kubernetes</span>
           <span class="s-tag">GitHub</span>
           <span class="s-tag">GitLab</span>
           <span class="s-tag">NVIDIA Spark Servers</span>
           <span class="s-tag">HubSpot Help Desk</span>
+          <span class="s-tag">Datto</span>
         </div>
       </div>
 
@@ -1730,6 +1559,16 @@ footer {
           <span class="s-tag">Tableau</span>
           <span class="s-tag">Excel Financial Modelling</span>
           <span class="s-tag">Star Schema Design</span>
+        </div>
+      </div>
+
+      <div class="skill-row">
+        <div class="skill-domain">Software &amp; Web</div>
+        <div class="skill-tags">
+          <span class="s-tag">C# (OOP, Data Structures)</span>
+          <span class="s-tag">JavaScript</span>
+          <span class="s-tag">React</span>
+          <span class="s-tag">Google Apps Script</span>
         </div>
       </div>
     </div>
@@ -1753,12 +1592,12 @@ footer {
           <span class="record-badge">Part-Time</span>
         </div>
         <div class="record-content">
-          <h3>AI and Data Systems Engineer</h3>
+          <h3>AI and Data Administrator</h3>
           <ul class="bullet-list">
-            <li>Prepare and feed domain datasets into the internal LLM running locally on NVIDIA Spark servers</li>
-            <li>Maintain local server infrastructure and administer cloud platforms for internal and client systems</li>
-            <li>Manage corporate IT support for The District Docklands via HubSpot Help Desk</li>
-            <li>Resolve hardware, network, and cloud issues for client stakeholders within strict contract SLAs</li>
+            <li>Administer local LLM server infrastructure on NVIDIA Spark and curate domain datasets for internal AI models while maintaining data privacy and access control</li>
+            <li>Engineered an end-to-end automated pipeline connecting lead generation tools to the CRM to streamline sales workflows and reduce manual data entry</li>
+            <li>Design data visualisations and business reports for clients and stakeholders to turn operational metrics into clear, actionable insights</li>
+            <li>Deliver corporate IT and network support for The District Docklands Corporation via HubSpot Help Desk and Datto to resolve hardware, network, and cloud issues</li>
           </ul>
         </div>
       </article>
@@ -1773,10 +1612,28 @@ footer {
         <div class="record-content">
           <h3>AI and Data Science Intern</h3>
           <ul class="bullet-list">
-            <li>Built 2 Streamlit dashboards in Python, pandas, and Plotly tracking 300+ student sessions</li>
-            <li>Analysed student attendance and mentor workloads to optimise staff rostering</li>
-            <li>Developed a React frontend using the Vapi Web SDK to automate AI voice interactions</li>
-            <li>Tested a Python computer vision model to process live camera feeds in real time</li>
+            <li>Built internal monitoring and analytics dashboards using Python, pandas, and Plotly to track live system usage and session performance</li>
+            <li>Analysed web traffic, session logs, and staff workloads using Python to find operational bottlenecks and improve team rostering</li>
+            <li>Connected a React and JavaScript frontend to backend voice APIs to handle automated user queries reliably</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="sub-section-label">Additional Experience</div>
+    <div class="record-stack">
+      <article class="record-card">
+        <div class="record-meta">
+          <span class="record-period">Sep 2023 to Present</span>
+          <div class="record-org">The Glen Tatts Kiosk</div>
+          <div class="record-loc">The Lottery Corporation | Melbourne, VIC</div>
+          <span class="record-badge">Part-Time</span>
+        </div>
+        <div class="record-content">
+          <h3>Store Manager (Part-Time)</h3>
+          <ul class="bullet-list">
+            <li>Balance daily cash transactions, reconciliations, and sales figures in Excel, sending accurate monthly financial reports to the store owner and centre management</li>
+            <li>Manage the roster for a team of 3 staff members and troubleshoot point-of-sale terminals, scanners, and store network issues to keep daily operations running smoothly</li>
           </ul>
         </div>
       </article>
@@ -1798,19 +1655,17 @@ footer {
           <span class="record-period">Mar 2026 to May 2026</span>
           <div class="record-org">InnovAIte, Deakin University</div>
           <div class="record-loc">Melbourne, VIC</div>
-          <span class="record-badge">Grade: High Distinction</span>
+          <span class="record-badge">Capstone Project</span>
         </div>
         <div class="record-content">
           <h3>Data Engineering Stream Lead: FireFusion Bushfire Forecasting Platform</h3>
-          <ul class="bullet-list two-col">
-            <li>Directed a 17-member data engineering team building a bushfire forecasting platform for Victoria</li>
-            <li>Designed a Hub-and-Spoke spatial-temporal database schema in Supabase across 60 grid cells</li>
-            <li>Coded a unified Python ETL pipeline aligning 78,691 fire, weather, and vegetation records</li>
-            <li>Programmed the reusable GridSnapper Python utility for coordinate alignment across all sub-teams</li>
-            <li>Implemented automated validation checks testing nulls, primary and foreign keys, and Victoria bounds</li>
-            <li>Established the data lineage framework to preserve raw coordinates for life-safety auditing</li>
-            <li>Authored CONTRIBUTING.md and enforced a 3-approval GitHub PR workflow across the repository</li>
-            <li>Mentored 8+ junior members 1-on-1 on schema mapping, API integration, and SQL views</li>
+          <div class="record-stack-line">Tech Stack: Python, PostgreSQL, Supabase, SQL, GitHub</div>
+          <ul class="bullet-list">
+            <li>Designed a spatial and temporal Hub and Spoke data model unifying five Victorian datasets into dimensional models for AI bushfire forecasting to help protect local communities</li>
+            <li>Built end to end ETL pipelines for data ingestion and integration while engineering a custom Python tool to clean and validate spatial records for data integrity</li>
+            <li>Set up DataOps observability and governance practices with a strict data lineage framework and Git code management rules requiring peer reviews to protect data quality</li>
+            <li>Mentored eight junior engineers and acted as a trusted specialist by creating clear data contracts and semantic layers to translate technical details for AI and backend teams</li>
+            <li>Applied strong analytical and problem solving skills to identify database storage limits early and escalated a clear business case to senior stakeholders to keep the project on schedule</li>
           </ul>
         </div>
       </article>
@@ -1820,16 +1675,16 @@ footer {
           <span class="record-period">Jun 2026</span>
           <div class="record-org">Deakin University</div>
           <div class="record-loc">Melbourne, VIC</div>
-          <span class="record-badge">Grade: High Distinction</span>
+          <span class="record-badge">Research Paper</span>
         </div>
         <div class="record-content">
           <h3>Research Paper: Domain Shift in Bushfire Tweet Classification</h3>
+          <div class="record-stack-line">Tech Stack: Python, PyTorch, Hugging Face, RoBERTa</div>
           <ul class="bullet-list">
             <li>Conducted a literature review on emergency misinformation and domain shift during bushfires</li>
-            <li>Benchmarked 6 machine learning model families to classify actionable bushfire tweets versus noise</li>
+            <li>Benchmarked six machine learning model families to classify actionable bushfire tweets versus noise</li>
             <li>Fine-tuned a RoBERTa transformer model in Python using PyTorch and Hugging Face libraries</li>
-            <li>Outperformed all baseline models, including a 1.3B-parameter zero-shot LLM, with a 0.886 F1 score</li>
-            <li>Authored an ACM-formatted research paper and achieved a High Distinction grade</li>
+            <li>Outperformed baseline models, including a zero-shot LLM, and authored an ACM-formatted research paper</li>
           </ul>
         </div>
       </article>
@@ -1847,14 +1702,13 @@ footer {
 
     <div class="edu-cert-split">
       <div class="box-card">
-        <span class="box-kicker">High Distinction Final-Year Average</span>
+        <span class="box-kicker">Computer Science</span>
         <h3 class="box-title">Bachelor of Computer Science (Major in Data Science)</h3>
         <div class="box-sub">Deakin University | Melbourne, VIC</div>
         <div class="box-period">Jul 2023 to Sep 2026</div>
         <ul class="bullet-list">
-          <li>Achieved a High Distinction average across all final-year subjects</li>
-          <li><strong>Capstone Project:</strong> Led 17-member data engineering team for a bushfire platform (High Distinction)</li>
-          <li><strong>Research Project:</strong> Benchmarked RoBERTa models for bushfire misinformation tweets (High Distinction)</li>
+          <li><strong>Capstone Project:</strong> Data Engineering Stream Lead for the FireFusion Victorian bushfire forecasting platform</li>
+          <li><strong>Research Project:</strong> Benchmarked RoBERTa models for bushfire misinformation tweets</li>
           <li><strong>Coursework:</strong> Data Wrangling, Machine Learning, NLP, Advanced Algorithms, and C# (OOP, Data Structures)</li>
           <li><strong>Extracurricular:</strong> Represented Deakin University in cricket at the 2024 UniSport Nationals tournament</li>
         </ul>
@@ -1998,7 +1852,7 @@ footer {
   bindCopyButton('copyEmailBtn', 'Email');
   bindCopyButton('copyPhoneBtn', 'Phone');
 
-  // Scoped Interactive Evidence Tabs (works independently for each multi-image project card)
+  // Scoped Interactive Evidence Tabs
   const evTabs = document.querySelectorAll('.ev-tab');
   evTabs.forEach(tab => {
     tab.addEventListener('click', () => {
@@ -2060,4 +1914,3 @@ footer {
 
 </body>
 </html>
-Refining portfolio and repository layout
